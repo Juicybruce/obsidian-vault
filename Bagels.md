@@ -1,18 +1,23 @@
 #recipe #cooking 
 
+Sources:
+- [Joshua Wiessman](https://www.joshuaweissman.com/recipes/the-best-homemade-new-york-bagels-recipe)
+- [Brian Lagerstrom](https://www.youtube.com/watch?v=fTEOs9BkF2c)
+- [Claire Saffitz](https://cooking.nytimes.com/article/bagels)
+
 Ingredients:
 
-**Dough**
-- 297g (1 ⅓ cup) water 
-- 5g (.5 Tbsp) active dry yeast
-- 23g malt syrup (or 18g  sugar)
-- 500g (3.5 cups) bread flour, plus extra for bench flour
-- 6g (1.5 tsp) kosher salt
+**Dough** (8 × 120g bagels, ~980g dough, 60% hydration)
+- 354g (1 ½ cups) water
+- 6g (2 tsp) active dry yeast
+- 24g malt syrup (or 21g sugar)
+- 590g (~4 ¼ cups) bread flour, plus extra for bench flour
+- 13g (1 Tbsp + ¼ tsp) kosher salt
 
 Water for boiling:
 - water (3 liters)
 - 1 Tbsp baking soda 
-- fair dollop of molasses (or 1/4 cup sugar)
+- 50g molasses (or 1/4 cup sugar)
 
 **Topping ('Everything' Bagels):**
 - 2 Tbsp garlic flakes
@@ -31,6 +36,7 @@ Method:
 5. Punch down, turn out and divide into 8 equal pieces
 6. make each piece into a taut ball, then rest on tray (covered) for 10 mins
 	1. Punch a hole in each ball and create doughnut shape
+7. Alternatively, roll out into a log and join to make a circle
 
 From here either proof overnight, move directly into boiling and cooking them:
 1. Boil water with other ingredients
